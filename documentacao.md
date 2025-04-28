@@ -2,10 +2,11 @@
 
 ## 1. Visão Geral
 **Tecnologia Utilizada**: 
-*** Python 
-*** FastAPI  
-*** Uvicorn
-*** XXX
+* Python 
+* FastAPI  
+* Uvicorn
+* XXX
+
 **Descrição**: Implementação de XXXX.  
 **Objetivo**: XXXXX.
 
